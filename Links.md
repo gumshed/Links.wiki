@@ -17,6 +17,8 @@ The Movement Dao-Links
 
 [Blog](https://medium.com/@movementDAO)
 
+[Creative Designs for the Dao](https://bitcointalk.org/index.php?topic=2126817.msg21243398#msg21243398)
+
 [Bounty Page](https://bitcointalk.org/index.php?topic=2329753)
 
 [Stage 1-Creative](https://medium.com/@movementDAO/the-movement-dao-bounties-stage-one-79860c5e3260)
