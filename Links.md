@@ -35,6 +35,8 @@ The Movement Dao-Links
 
 [Korea](https://bitcointalk.org/index.php?topic=2353516.0)
 
+[Korean Blog](https://medium.com/@MovementKorea)
+
 [Dutch](https://bitcointalk.org/index.php?topic=2115837)
 
 [France](https://bitcointalk.org/index.php?topic=2353516.0)
