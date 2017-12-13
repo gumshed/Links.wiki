@@ -1,6 +1,8 @@
 
 The Movement Dao-Links
 
+[BitcoinTalk](https://bitcointalk.org/index.php?topic=2068554.0)
+
 [EtherDelta](https://etherdelta.com/#MVT-ETH)
 
 [Whitepaper](https://github.com/MovementDAO/Whitepaper/blob/master/The%20Movement%20DAO%20Whitepaper%20V1.pdf)
