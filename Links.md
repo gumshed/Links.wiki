@@ -13,13 +13,15 @@ The Movement Dao-Links
 
 [Telegram](https://t.me/TheMovementDAO?)
 
+[Discord](https://discordapp.com/invite/VNTdXss)
+
 [Blog](https://medium.com/@movementDAO)
 
 [Bounty Page](https://bitcointalk.org/index.php?topic=2329753)
 
-[Stage 1](https://medium.com/@movementDAO/the-movement-dao-bounties-stage-one-79860c5e3260)
+[Stage 1-Creative](https://medium.com/@movementDAO/the-movement-dao-bounties-stage-one-79860c5e3260)
 
-[Stage 2](https://bitcointalk.org/index.php?topic=2560906.msg26089519#msg26089519)
+[Stage 2-Signature](https://bitcointalk.org/index.php?topic=2560906.msg26089519#msg26089519)
 
 [Genesis Data](https://github.com/MovementDAO/MVT/blob/master/Genesis%20Participant%20Data/The%20Movement%20DAO%20-%20Genesis%20Participant%20List.csv)
 
@@ -48,5 +50,10 @@ The Movement Dao-Links
 [Russia](https://bitcointalk.org/index.php?topic=2093521.0)
 
 [Turkey](https://bitcointalk.org/index.php?topic=2349986.0)
+
+[Decentraland](https://decentraland.org/)
+
+[A-Frame](https://aframe.io/#)
+
 
 
