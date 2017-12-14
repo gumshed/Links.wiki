@@ -1,1 +1,0 @@
-![](file:///Users/JoshErickson/Desktop/PERSONAL/Crypto/The%20Movement%20Dao/banner.png)
