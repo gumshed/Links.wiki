@@ -27,6 +27,8 @@ The Movement Dao-Links
 
 [Stage 2-Signature](https://bitcointalk.org/index.php?topic=2560906.msg26089519#msg26089519)
 
+[Stage 3-Twitter](https://bitcointalk.org/index.php?topic=2721573)
+
 [Genesis Data](https://github.com/MovementDAO/MVT/blob/master/Genesis%20Participant%20Data/The%20Movement%20DAO%20-%20Genesis%20Participant%20List.csv)
 
 [Greenpoint](https://github.com/MovementDAO/Greenpoint/blob/master/Decentraland/Greenpoint-Terraform.md)
